@@ -114,7 +114,7 @@ Scenes: one chapter per file film/ch_<x>.js, functions on window.CH, add the nam
   Anchors: SB.A(id) start, SB.B(id) end, SB.at(id, frac), W(id, word) from marks. Kit: KIT.formula/plot/curve/errFill/
   fitWin/brackets/probe/scoreboard/digits/magnifier/surf3d/fit2 (references/math.md). Cutty: CAMEOS in ch_cameo.js.
 Commands (from {SKILL}):
-  cd projects/{slug} && caffeinate -dimsu {py} src/build_timeline.py   # TTS + timing.js; printed dur (incl. the 26 s outro) >= 495 s (8:15)
+  cd projects/{slug} && caffeinate -ims {py} src/build_timeline.py   # TTS + timing.js; printed dur (incl. the 26 s outro) >= 495 s (8:15)
   .venv/bin/python engine/render.py projects/{slug}/film --stills 1 5 9     # full-size stills -> film/review/
   .venv/bin/python engine/render.py projects/{slug}/film --motion 0 10      # 12-frame motion sheet
   scripts/finish.sh projects/{slug} {slug}_opening_v1 --clip 0 34           # opening sample: render, mix, QC (background)

@@ -20,7 +20,7 @@ esac
 [[ -f $P/film/film.js && -f $P/src/mix.sh ]] || { echo "$P has no film/film.js or src/mix.sh"; exit 2; }
 mkdir -p $P/logs $P/output
 LOG=$P/logs/$NAME.log; : > $LOG
-caffeinate -dimsu -w $$ &
+caffeinate -ims -w $$ &
 say() { print -r -- "== $(date +%T) $*" | tee -a $LOG; }
 fail() { print -r -- "FAILED: $*" | tee -a $LOG; print FINISH_FAILED | tee -a $LOG; exit 1; }
 run() { "$@" >> $LOG 2>&1 || fail "$* (see $LOG)"; }
